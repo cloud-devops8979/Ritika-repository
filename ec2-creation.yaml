@@ -26,5 +26,5 @@ Resources:
 
       Tags:
         - Key: Name
-          Value: ec2-create-automatic-remove
+          Value: ec2-create-automatic-remove-ultra
   
