@@ -5,7 +5,7 @@ Resources:
   MyS3AccessRole:
     Type: 'AWS::IAM::Role'
     Properties:
-      RoleName: 'EC2-role-creation-automatic'
+      RoleName: 'EC2-role-creation-automatic-creation'
       Description: 'Allows EC2 instances'
       
       # The Trust Policy: Defines who can assume this role
@@ -23,7 +23,7 @@ Resources:
       ManagedPolicyArns:
         - 'arn:aws:iam::aws:policy/AmazonS3ReadOnlyAccess'
         - 'arn:aws:iam::aws:policy/AmazonEC2ReadOnlyAccess'
-        
+        - 'arn:aws:iam::aws:policy/AmazonS3FullAccess'
 
       # Inline Policies: Custom policies defined inside this role
       Policies:
