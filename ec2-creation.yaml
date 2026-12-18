@@ -12,10 +12,7 @@ Resources:
           FromPort: 22
           ToPort: 22
           CidrIp: 0.0.0.0/0 # For better security, restrict this to your IP
-        - IpProtocol: tcp
-          FromPort: 80
-          ToPort: 80
-          CidrIp: 0.0.0.0/0 # For better security, restrict this to your IP
+        
         
   # 2. Define the EC2 Instance
   MyEC2Instance:
@@ -29,5 +26,5 @@ Resources:
 
       Tags:
         - Key: Name
-          Value: ec2-create-automatic
+          Value: ec2-create-automatic-remove
   
